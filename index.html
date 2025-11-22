@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard CV — Ghaith Ghrairi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg: #0b1220;
+  --text: #e6eef8;
+  --muted: #9aa4b2;
+  --accent: #5eead4;
+  --accent2: #60a5fa;
+  --card: rgba(255,255,255,0.03);
+  --border: rgba(255,255,255,0.1);
+  --radius: 14px;
+  --shadow: 0 8px 25px rgba(0,0,0,0.5);
+  font-family: "Inter", sans-serif;
+}
+body{
+  background: linear-gradient(180deg,#071029,#07172a);
+  margin:0;
+  padding:0;
+  color:var(--text);
+}
+.dashboard{
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+aside{
+  background: rgba(255,255,255,0.04);
+  padding:20px;
+  border-right:1px solid var(--border);
+}
+aside h2{
+  font-size:18px;
+  margin-bottom:20px;
+}
+aside a{
+  display:block;
+  padding:10px 12px;
+  text-decoration:none;
+  color:var(--text);
+  border-radius:8px;
+  margin-bottom:8px;
+  transition:0.25s;
+}
+aside a:hover{
+  background:rgba(255,255,255,0.1);
+}
+main{
+  padding:25px;
+}
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:var(--radius);
+  margin-bottom:22px;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+}
+h3{margin:0 0 10px 0;}
+ul{margin:0 0 0 18px;padding:0;}
+li{margin-bottom:6px;color:var(--text);}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+@media(max-width:850px){
+  .dashboard{
+    grid-template-columns:1fr;
+  }
+  .grid{
+    grid-template-columns:1fr;
+  }
+  aside{
+    display:flex;
+    overflow-x:auto;
+    gap:12px;
+  }
+  aside a{
+    white-space:nowrap;
+  }
+}
+.title{
+  font-size:26px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+.highlight{
+  color:var(--accent);
+  font-weight:700;
+}
+.badge{
+  display:inline-block;
+  padding:6px 12px;
+  background:rgba(255,255,255,0.1);
+  border-radius:10px;
+  font-size:13px;
+  margin-right:8px;
+  margin-bottom:6px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside>
+    <h2>Menu</h2>
+    <a href="#info">Informations</a>
+    <a href="#objective">Objectif</a>
+    <a href="#education">Éducation</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#skills">Compétences</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <!-- CONTENT -->
+  <main>
+
+    <div id="info" class="card">
+      <div class="title">Dashboard CV — <span class="highlight">Ghaith Ghrairi</span></div>
+      <p><strong>Date de naissance :</strong> 13 Mai 2004</p>
+      <p><strong>Adresse :</strong> Boumhal, Ben Arous, Tunisie</p>
+      <p><strong>Téléphone :</strong> +216 56 917 776</p>
+      <p><strong>Email :</strong> ghrairighaith249@gmail.com</p>
+    </div>
+
+    <div id="objective" class="card">
+      <h3>🎯 Objectif Professionnel</h3>
+      <p>Seeking a career in IT and technology oriented industry to utilize my knowledge, skill,
+      adaptability and team-work.</p>
+    </div>
+
+    <div id="education" class="card">
+      <h3>📘 Éducation</h3>
+
+      <div class="grid">
+        <div>
+          <h4>Rades Higher Institute of Technological Studies</h4>
+          <p><strong>Diplôme :</strong> Bachelor’s Degree</p>
+          <p><strong>Domaine :</strong> Computer Science / Information Systems Technology / Embedded System</p>
+          <p><strong>Période :</strong> 2023 - 2026</p>
+        </div>
+
+        <div>
+          <h4>High School Cité Essalem Boumhal</h4>
+          <p><strong>Baccalauréat :</strong> Informatique</p>
+          <p><strong>Année :</strong> 2023</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="certifications" class="card">
+      <h3>🏅 Licences & Certifications</h3>
+      <p><strong>Microsoft Office Specialist : Word 2016 Expert</strong></p>
+      <p>Certiport — Pearson Vue Business</p>
+      <p><strong>Année :</strong> 2023</p>
+      <p><strong>ID :</strong> 90087474</p>
+    </div>
+
+    <div id="skills" class="card">
+      <h3>💡 Compétences</h3>
+
+      <div class="badge">Systèmes électroniques</div>
+      <div class="badge">Circuits numériques</div>
+      <div class="badge">Python</div>
+      <div class="badge">Programmation système</div>
+      <div class="badge">POO</div>
+      <div class="badge">C / Java / MATLAB / PHP</div>
+      <div class="badge">HTML / CSS / JavaScript</div>
+      <div class="badge">Web Technologies : PHP</div>
+      <div class="badge">MySQL</div>
+      <div class="badge">MATLAB Tools</div>
+      <div class="badge">Algorithm & Data Structure</div>
+      <div class="badge">WordPress</div>
+      <div class="badge">Développement côté serveur</div>
+    </div>
+
+    <div id="contact" class="card">
+      <h3>📞 Contact</h3>
+      <p><strong>Email :</strong> ghrairighaith249@gmail.com</p>
+      <p><strong>Téléphone :</strong> +216 56 917 776</p>
+      <p><strong>Adresse :</strong> Boumhal, Ben Arous, Tunisie</p>
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
